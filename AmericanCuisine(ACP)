@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+</title>American Cuisine
+</head>
+<body>
+    <!-- Heading -->
+     <h1>American Cuisine<h1>
+
+        <!-- Navigation -->
+         <ul>
+            <a> href+"Index.html"</a>
+a href="https://www.nationalgeographic.com/history/article/suprising-food-origins"</ul>
+    
+</a>
+<li><a href="#">Online Resources</a></li>
+<li><a href="#">Learn More</a></li>
+<li><a href="#">Contact Us</a></li>
+</ul>
+
+        <!-- Intro -->
+         <h2>What is American Cuisine?</h2>
+         <p>American cuisine is a rich melting pot that blends Indigenous Native American ingredients with global flavors brought by
+        waves of immigrants. The result is a highly regional, comforting food culture—ranging from Southern barbecue to New
+        England seafood—where global recipes have been uniquely adapted into national staples.
+.</p>
+
+         <!--content -1 -->
+         <h2>American Cuisine's Origin</h2>
+         <p>American cuisine has no single point of origin. Rather, it is a constantly evolving tapestry of global traditions,
+        beginning with the agricultural practices of Indigenous Native Americans, shaped by generations of diverse immigrants,
+        and deeply influenced by the cultural contributions of enslaved Africans.
+</p>
+         <h3>Types of American Cuisine</h3>
+         <p> American cuisine is a rich "melting pot" that blends Native American, European, African, and Latin traditions. The
+        country’s vast geography dictates its flavors, resulting in distinct regional types of cuisine rather than one unified
+        national menu.
+</p>
+
+         <!-- content-2 -->
+          <h2>Is American Cuisine good for you?</h2>
+          <p>American cuisine as a whole is not inherently bad for you, but the Standard American Diet (SAD) relies heavily on
+        ultra-processed foods, added sugars, and oversized portions, which are linked to chronic diseases like obesity. However,
+        the cuisine also includes incredibly healthy staples depending on what you choose.
+</p>
+
+          
+     </body>
+     </html>
